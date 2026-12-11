@@ -74,6 +74,12 @@ div[class*="listItem"]:has([data-list-item-id="guildsnav___app-download-button"]
 	}
 }
 
+/* Fit and finish to the new tab bar feature */
+[class^="tab"] {
+	height: var(--custom-app-top-bar-height) !important;
+	border-radius: unset !important;
+}
+
 /* Make search box shorter when unfocused [theroxis] */
 [class^="search_"] {
 	width: unset !important;

@@ -57,7 +57,8 @@
 	[class*="scrollerInner"][data-list-id="chat-messages"] > [class*="container"], /* Thread post channel reaction bar (at the start) */
 	[class*="chat"] > [class*="content"] > [class*="container"], /* The rest from here I forgot what they are for */
 	[class*="scrollerInner"] > [class*="wrapper"],
-	[class*="scrollerInner"] > [class*="wrapper"] > [class*="cozy"] {
+	[class*="scrollerInner"] > [class*="wrapper"] > [class*="cozy"],
+	[class*="tabBar"] {
 		background-color: transparent !important;
 	}
 
@@ -87,7 +88,8 @@
 		background-color: rgba(0,0,0,0.25) !important;
 	}
 	[class*="page"][role="status"], /* Another server loading place holder */
-	[class*="page_"] > div > [class*="container"] { /* Server friends side bar */
+	[class*="page_"] > div > [class*="container"], /* Server friends side bar */
+	[class*="tabActive"] {
 		background-color: rgba(0,0,0,0.5) !important;
 	}
 	[class*="chatLayerWrapper"]:has([class*="resizeHandle"]) > [class*="container"] { /* VC chat side panel itself */
